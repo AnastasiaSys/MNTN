@@ -1,0 +1,305 @@
+body{
+   
+    background-image: url(../media/header.png);
+    background-repeat: no-repeat;
+    background-color: rgb(11 29 38);
+
+  
+  
+}
+
+a{
+    color: #fff;
+    text-decoration: none;
+    
+}
+
+.header__top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 500;
+    padding: 0 80px;
+    padding-top: 60px;
+    
+}
+.logo{
+    font-size: .65cm;
+  
+ 
+}
+.menu__list{
+    display: flex;
+    align-items: center;
+    gap: 0 40px;
+    font-size: 15px;
+    font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+ul.menu__list{
+    padding: 0;
+}
+.account{
+    display: flex;
+    align-items: center;
+    gap: 0 10px;
+    font-size: 15px;
+
+}
+.container{
+   max-width: 1760px;
+    margin: 0 auto;
+    color: #fff;
+    
+}
+.header_content{
+color: #fff;
+padding-top: 190px;
+
+
+}
+.hiking{
+    padding-left: 300px ;
+padding-right: 300px;
+     display: flex;
+    align-items: center;
+    color: #FBD784;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+p{
+    padding-left: 10px;  
+    padding-right: 10px; 
+       font-size: 15px;
+        font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+
+}
+h1{
+    display: flex;
+    align-items: center;
+    font-weight: normal;
+    font-size: 66px;
+    margin: 0;
+    padding: 32px 300px;
+   
+    
+}
+.scroll{
+    display: flex;
+    align-items: center;
+    padding-left: 300px ;
+    font-weight: bold;
+    padding-bottom: 300px;
+
+    
+}
+.follow-start{
+    color: #fff;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding: 0px 50px;
+
+  
+}
+
+.follow p{
+    transform: rotate(90deg);
+    width: 70px;
+    font-size: 15px;
+   
+}
+
+.follow img{
+   
+    padding-left: 30px;
+    padding-top: 20px;
+    
+}
+.start{
+    font-size: 15px;
+    text-align: right;
+}
+
+.content{
+    padding-top: 542px;
+    display: flex;
+    justify-content: center;
+    
+}
+
+.hiking_2{
+    padding-left: 200px;
+    padding-right: 300px;
+     display: flex;
+    align-items: center;
+    color: #FBD784;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.content h1{
+    font-size: 50px;
+    padding-right: 200px;
+    padding-left: 200px;
+
+}
+
+.content_text{
+    padding: 30px 200px 20px;
+    padding-right: 100px;
+    line-height: 30px;
+    
+
+}
+
+.content_left{
+    padding-top: 140px;
+}
+
+.scroll_2{
+     display: flex;
+    align-items: center;
+    padding-left: 200px ;
+    color: #FBD784;
+    font-weight: bold;
+
+}
+.content_right{
+    padding-right: 100px;
+   
+    
+}
+
+.content_2{
+    padding-top: 200px;
+    display: flex;
+    justify-content: center;
+    
+}
+.content_right_2{
+    padding-left: 200px;
+   
+    
+}
+
+
+.hiking_3{
+    padding-left: 100px;
+    padding-right: 200px;
+     display: flex;
+    align-items: center;
+    color: #FBD784;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.content_2 h1{
+    font-size: 50px;
+    padding-right: 200px;
+    padding-left: 100px;
+
+}
+
+.content_text_2{
+    padding: 30px 100px 20px;
+    padding-right: 100px;
+    line-height: 30px;
+    
+
+}
+
+.content_left_2{
+    padding-top: 140px;
+}
+
+.scroll_3{
+    display: flex;
+    align-items: center;
+    padding-left: 100px ;
+    color: #FBD784;
+    font-weight: bold;
+
+}
+
+.content_3{
+    padding-top: 200px;
+    display: flex;
+    justify-content: center;
+    padding-bottom: 200px;
+    
+}
+.content_3 h1{
+    font-size: 50px;
+    padding-right: 200px;
+    padding-left: 200px;
+
+}
+.end{
+    
+    padding-left: 100px ;
+    padding-right: 200px;
+     display: flex;
+    justify-content: space-between;
+}
+
+.end .logo{
+    padding-left: 100px;
+   
+}
+
+.end .get{
+    padding-left: 90px;
+    line-height: 30px;
+    
+
+}
+
+.Copyright p{
+    color: #47555C;
+    padding-top: 100px;
+    margin-bottom: 100px;
+
+}
+
+.modul_3{
+    
+    
+}
+
+.modul_2{
+    padding-right: 212px;
+    padding-left: 350px;
+}
+
+.blog_1{
+    color: #FBD784;
+    font-weight: bold;
+}
+.blog_1_1{
+    width: 180px;
+}
+
+.blog_2{
+    color: #FBD784;
+    font-weight: bold;
+}
+.blog_2_1{
+    line-height: 25px;
+    width: 100px;
+
+}
+
+
+
+
+
+
+
+
+
+
+
